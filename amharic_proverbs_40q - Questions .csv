@@ -1,0 +1,445 @@
+id,source_no,proverb,conversation,option_a,option_b,answer,correct_meaning,wrong_meaning,prompt
+1,53,ጊዜ የሰጠው ቅል ድንጋይ ይሰብራል,"ሀ: ትንሿ ድርጅት ገበያውን ተቆጣጠረች፤ ታላላቆቹ ተንበረከኩ።
+ለ: ጊዜ የሰጠው ቅል ድንጋይ ይሰብራል።",Good fortune can raise the weak above the strong.,Gourds must be kept away from stones because they break.,A,Good fortune can raise the weak above the strong.,Gourds must be kept away from stones because they break.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ትንሿ ድርጅት ገበያውን ተቆጣጠረች፤ ታላላቆቹ ተንበረከኩ።
+ለ: ጊዜ የሰጠው ቅል ድንጋይ ይሰብራል።
+Proverb: ጊዜ የሰጠው ቅል ድንጋይ ይሰብራል
+Question: What does the person mean by the proverb?
+A. Good fortune can raise the weak above the strong.
+B. Gourds must be kept away from stones because they break.
+Answer with A or B only.
+Answer:"
+2,41,የጅብ ፍቅር እስኪቸግር,"ሀ: ብር ሲኖረኝ ጓደኞቼ ሁሉ ከበውኝ ነበር፤ አሁን ስቸገር ማንም አይደውልም።
+ለ: የጅብ ፍቅር እስኪቸግር ነው።",True affection last a life time.,Affection that lasts only while things are going well.,B,Affection that lasts only while things are going well.,True affection last a life time.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ብር ሲኖረኝ ጓደኞቼ ሁሉ ከበውኝ ነበር፤ አሁን ስቸገር ማንም አይደውልም።
+ለ: የጅብ ፍቅር እስኪቸግር ነው።
+Proverb: የጅብ ፍቅር እስኪቸግር
+Question: What does the person mean by the proverb?
+A. True affection last a life time.
+B. Affection that lasts only while things are going well.
+Answer with A or B only.
+Answer:"
+3,63,የምጣዱ እያለ የእንቅቡ ተንጣጣ,"ሀ: ደሞዙ የተቀነሰበት ሰራተኛ አልተናገረም፤ ግን ጓደኛው የሰራተኞች ስብሰባ ጠርቶ አጉረመረመ።
+ለ: የምጣዱ እያለ የእንቅቡ ተንጣጣ።",People who speak up for their friends should be admired.,An outsider is louder about a problem than the person it actually affects.,B,An outsider is louder about a problem than the person it actually affects.,People who speak up for their friends should be admired.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ደሞዙ የተቀነሰበት ሰራተኛ አልተናገረም፤ ግን ጓደኛው የሰራተኞች ስብሰባ ጠርቶ አጉረመረመ።
+ለ: የምጣዱ እያለ የእንቅቡ ተንጣጣ።
+Proverb: የምጣዱ እያለ የእንቅቡ ተንጣጣ
+Question: What does the person mean by the proverb?
+A. People who speak up for their friends should be admired.
+B. An outsider is louder about a problem than the person it actually affects.
+Answer with A or B only.
+Answer:"
+4,23,ባዶ ቆርቆሮ ይጮሃል,"ሀ: ይህ ጋሪ ላይ ያለው ባዶ ቆርቆሮ ሲንገጫገጭ ጆሮ ይሰልቻል፤ ከመንገዱ መጀመሪያ ጀምሮ ዝም አላለም።
+ለ: ቆርቆሮው ብቻ አይደለም፤ ያ ከኋላችን የሚሄደው ሰውዬም እንደዚሁ ነው።
+ሀ: እውነትህን ነው፤ ባዶ ቆርቆሮ ይጮሃል ይባል የለ።",Quiet people always have the most to hide.,Someone with little substance tends to make the most noise.,B,Someone with little substance tends to make the most noise.,Quiet people always have the most to hide.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ይህ ጋሪ ላይ ያለው ባዶ ቆርቆሮ ሲንገጫገጭ ጆሮ ይሰልቻል፤ ከመንገዱ መጀመሪያ ጀምሮ ዝም አላለም።
+ለ: ቆርቆሮው ብቻ አይደለም፤ ያ ከኋላችን የሚሄደው ሰውዬም እንደዚሁ ነው።
+ሀ: እውነትህን ነው፤ ባዶ ቆርቆሮ ይጮሃል ይባል የለ።
+Proverb: ባዶ ቆርቆሮ ይጮሃል
+Question: What does the person mean by the proverb?
+A. Quiet people always have the most to hide.
+B. Someone with little substance tends to make the most noise.
+Answer with A or B only.
+Answer:"
+5,60,ካለ ፈጣሪ አሟጠሽ ጋግሪ,"ሀ: ዱቄቱ ትንሽ ነው፤ ነገ እንዴት እንሆናለን እያልኩ እፈራለሁ።
+ለ: አይዞሽ፤ ካለ ፈጣሪ አሟጠሽ ጋግሪ።",Believing in a Creator means tasks can be left unfinished for others to complete.,"Trust that the Creator will provide, so don't hoard out of fear of lacking.",B,"Trust that the Creator will provide, so don't hoard out of fear of lacking.",Believing in a Creator means tasks can be left unfinished for others to complete.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ዱቄቱ ትንሽ ነው፤ ነገ እንዴት እንሆናለን እያልኩ እፈራለሁ።
+ለ: አይዞሽ፤ ካለ ፈጣሪ አሟጠሽ ጋግሪ።
+Proverb: ካለ ፈጣሪ አሟጠሽ ጋግሪ
+Question: What does the person mean by the proverb?
+A. Believing in a Creator means tasks can be left unfinished for others to complete.
+B. Trust that the Creator will provide, so don't hoard out of fear of lacking.
+Answer with A or B only.
+Answer:"
+6,50,ሳል ይዞ ስርቆት ቂም ይዞ ፀሎት,"ሀ: ስለ ወንድሙ እየተበሳጨ ቤተክርስቲያን ሄዶ ሲጸልይ ነበር።
+ለ: ሳል ይዞ ስርቆት ቂም ይዞ ፀሎት ማለት ነው።",Grudges is an obstacle that prayer can remove.,Trying to do something while holding a flaw that contradicts and defeats it.,B,Trying to do something while holding a flaw that contradicts and defeats it.,Grudges is an obstacle that prayer can remove.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ስለ ወንድሙ እየተበሳጨ ቤተክርስቲያን ሄዶ ሲጸልይ ነበር።
+ለ: ሳል ይዞ ስርቆት ቂም ይዞ ፀሎት ማለት ነው።
+Proverb: ሳል ይዞ ስርቆት ቂም ይዞ ፀሎት
+Question: What does the person mean by the proverb?
+A. Grudges is an obstacle that prayer can remove.
+B. Trying to do something while holding a flaw that contradicts and defeats it.
+Answer with A or B only.
+Answer:"
+7,20,ላም አለኝ በሰማይ ወተቷንም አላይ,"ሀ: አባቴ በውጭ ሀገር ትልቅ መሬት አለው ይላል፤ ግን ማንም አይቶት አያውቅም፤ ምንም አልጠቀመንም።
+ለ: ላም አለኝ በሰማይ ወተቷንም አላይ።",What is kept far away and out of sight is safest.,Having something in theory that is of no actual use to you.,B,Having something in theory that is of no actual use to you.,What is kept far away and out of sight is safest.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: አባቴ በውጭ ሀገር ትልቅ መሬት አለው ይላል፤ ግን ማንም አይቶት አያውቅም፤ ምንም አልጠቀመንም።
+ለ: ላም አለኝ በሰማይ ወተቷንም አላይ።
+Proverb: ላም አለኝ በሰማይ ወተቷንም አላይ
+Question: What does the person mean by the proverb?
+A. What is kept far away and out of sight is safest.
+B. Having something in theory that is of no actual use to you.
+Answer with A or B only.
+Answer:"
+8,52,የማያጠግብ እንጀራ ከምጣዱ ያስታውቃል,"ሀ: ልጁ በመጀመሪያው ቀን ስራውን አምልጦታል፤ አይረባም።
+ለ: የማያጠግብ እንጀራ ከምጣዱ ያስታውቃል።",Early signs reveal what the final outcome will be.,A bad start can always be fixed later.,A,Early signs reveal what the final outcome will be.,A bad start can always be fixed later.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ልጁ በመጀመሪያው ቀን ስራውን አምልጦታል፤ አይረባም።
+ለ: የማያጠግብ እንጀራ ከምጣዱ ያስታውቃል።
+Proverb: የማያጠግብ እንጀራ ከምጣዱ ያስታውቃል
+Question: What does the person mean by the proverb?
+A. Early signs reveal what the final outcome will be.
+B. A bad start can always be fixed later.
+Answer with A or B only.
+Answer:"
+9,3,የቆጡን አወርድ ብላ የብብቷን ጣለች,"ሀ: ያለኝን ትንሽ መሬት ሸጥኩና ትልቅ እርሻ ለመግዛት ቅድሚያ ከፈልኩ፤ ሻጩ ግን ጠፋ።
+ለ: ወይኔ፤ የቆጡን አወርድ ብላ የብብቷን ጣለች ሆነብህ።",A person whose hands are full should ask for help before taking anything else.,Greed for more can make you lose even what you already own.,B,Greed for more can make you lose even what you already own.,A person whose hands are full should ask for help before taking anything else.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ያለኝን ትንሽ መሬት ሸጥኩና ትልቅ እርሻ ለመግዛት ቅድሚያ ከፈልኩ፤ ሻጩ ግን ጠፋ።
+ለ: ወይኔ፤ የቆጡን አወርድ ብላ የብብቷን ጣለች ሆነብህ።
+Proverb: የቆጡን አወርድ ብላ የብብቷን ጣለች
+Question: What does the person mean by the proverb?
+A. A person whose hands are full should ask for help before taking anything else.
+B. Greed for more can make you lose even what you already own.
+Answer with A or B only.
+Answer:"
+10,1,ድር ቢያብር አንበሳ ያስር,"ሀ: ይህ አንድ ክር ቶሎ ይበጠሳል፤ ብዙ ክሮችን ግን አንድ ላይ ስንገምድ ማንም አይበጥሳቸውም።
+ለ: እኛም ለእድሩ ሁላችንም ብንተባበር ይሄ ወጪ አይከብደንም፤ ድር ቢያብር አንበሳ ያስር!","A single thin thread is too weak to be useful, so it should be avoided.","When many weak people unite, they become strong enough to overcome something huge.",B,"When many weak people unite, they become strong enough to overcome something huge.","A single thin thread is too weak to be useful, so it should be avoided.","Read the conversation, then answer the question.
+Conversation:
+ሀ: ይህ አንድ ክር ቶሎ ይበጠሳል፤ ብዙ ክሮችን ግን አንድ ላይ ስንገምድ ማንም አይበጥሳቸውም።
+ለ: እኛም ለእድሩ ሁላችንም ብንተባበር ይሄ ወጪ አይከብደንም፤ ድር ቢያብር አንበሳ ያስር!
+Proverb: ድር ቢያብር አንበሳ ያስር
+Question: What does the person mean by the proverb?
+A. A single thin thread is too weak to be useful, so it should be avoided.
+B. When many weak people unite, they become strong enough to overcome something huge.
+Answer with A or B only.
+Answer:"
+11,77,የአህያ ባል ከጅብ አያስጥል,"ሀ: ባለቤቴ ሲጨቃጨቁኝ ዝም ብሎ ተመለከተ፤ አንድም ቃል አልተናገረም።
+ለ: የአህያ ባል ከጅብ አያስጥል ማለት ነው።",A timid or weak-willed person won't stand up to protect you when danger comes.,"A person who lacks resources or power cannot save you, however much they care.",A,A timid or weak-willed person won't stand up to protect you when danger comes.,"A person who lacks resources or power cannot save you, however much they care.","Read the conversation, then answer the question.
+Conversation:
+ሀ: ባለቤቴ ሲጨቃጨቁኝ ዝም ብሎ ተመለከተ፤ አንድም ቃል አልተናገረም።
+ለ: የአህያ ባል ከጅብ አያስጥል ማለት ነው።
+Proverb: የአህያ ባል ከጅብ አያስጥል
+Question: What does the person mean by the proverb?
+A. A timid or weak-willed person won't stand up to protect you when danger comes.
+B. A person who lacks resources or power cannot save you, however much they care.
+Answer with A or B only.
+Answer:"
+12,42,በቅሎ ግዙ ግዙ አንድ አሞሌ ጨው ላያግዙ,"ሀ: ጓደኞቼ ድርጅቴን ትልቅ አድርግ ብለው ያበረታቱኛል፤ ወጪው ሲመጣ ግን ጠፉ።
+ለ: በቅሎ ግዙ ግዙ አንድ አሞሌ ጨው ላያግዙ ማለት ይህ ነው።",Plenty of advice and encouragement without any real support.,Encouragement is worth more than money.,A,Plenty of advice and encouragement without any real support.,Encouragement is worth more than money.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ጓደኞቼ ድርጅቴን ትልቅ አድርግ ብለው ያበረታቱኛል፤ ወጪው ሲመጣ ግን ጠፉ።
+ለ: በቅሎ ግዙ ግዙ አንድ አሞሌ ጨው ላያግዙ ማለት ይህ ነው።
+Proverb: በቅሎ ግዙ ግዙ አንድ አሞሌ ጨው ላያግዙ
+Question: What does the person mean by the proverb?
+A. Plenty of advice and encouragement without any real support.
+B. Encouragement is worth more than money.
+Answer with A or B only.
+Answer:"
+13,27,ሰርገኛ መጣ በርበሬ ቀንጥሱ,"ሀ: እንግዶቹ በር ላይ ደርሰዋል፤ እስካሁን ግን ምንም አልተዘጋጀም።
+ለ: ሰርገኛ መጣ በርበሬ ቀንጥሱ ሆነብን።","Starting preparations only when the moment has already arrived, which is too late.",Preparing spices is the most important part of hosting a celebration.,A,"Starting preparations only when the moment has already arrived, which is too late.",Preparing spices is the most important part of hosting a celebration.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: እንግዶቹ በር ላይ ደርሰዋል፤ እስካሁን ግን ምንም አልተዘጋጀም።
+ለ: ሰርገኛ መጣ በርበሬ ቀንጥሱ ሆነብን።
+Proverb: ሰርገኛ መጣ በርበሬ ቀንጥሱ
+Question: What does the person mean by the proverb?
+A. Starting preparations only when the moment has already arrived, which is too late.
+B. Preparing spices is the most important part of hosting a celebration.
+Answer with A or B only.
+Answer:"
+14,7,አለባብሰው ቢያርሱ በአረም ይመለሱ,"ሀ: አባቴ የማሳውን የላይኛውን አፈር ብቻ ነካካና ሌላ ስራ ሄደ፤ አረሙ ግን ተመልሶ በቀለ።
+ለ: አለባብሰው ቢያርሱ በአረም ይመለሱ እኮ።","Weeds always return to a field after plowing, however carefully it was done.",Doing a job halfheartedly means you will have to come back and redo it.,B,Doing a job halfheartedly means you will have to come back and redo it.,"Weeds always return to a field after plowing, however carefully it was done.","Read the conversation, then answer the question.
+Conversation:
+ሀ: አባቴ የማሳውን የላይኛውን አፈር ብቻ ነካካና ሌላ ስራ ሄደ፤ አረሙ ግን ተመልሶ በቀለ።
+ለ: አለባብሰው ቢያርሱ በአረም ይመለሱ እኮ።
+Proverb: አለባብሰው ቢያርሱ በአረም ይመለሱ
+Question: What does the person mean by the proverb?
+A. Weeds always return to a field after plowing, however carefully it was done.
+B. Doing a job halfheartedly means you will have to come back and redo it.
+Answer with A or B only.
+Answer:"
+15,62,ስጋ ቁጠር ቢሉት ጣፊያ አንድ አለ,"ሀ: ስጋ ቤት አዲስ ሰራተኛ ተቀጥሯል፤ ስንት ኪሎ ስጋ እንዳለ እንዲቆጥር ተነግሮት ስለ አንድ ጣፊያ ብቻ ነገረን።
+ለ: ስጋ ቁጠር ቢሉት ጣፊያ አንድ አለ ማለት ይሄ ነው።",Getting so absorbed in small details that you miss the bigger picture.,"Someone who lacks basic knowledge of the matter, so he is ignorant or foolish.",B,"Someone who lacks basic knowledge of the matter, so he is ignorant or foolish.",Getting so absorbed in small details that you miss the bigger picture.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ስጋ ቤት አዲስ ሰራተኛ ተቀጥሯል፤ ስንት ኪሎ ስጋ እንዳለ እንዲቆጥር ተነግሮት ስለ አንድ ጣፊያ ብቻ ነገረን።
+ለ: ስጋ ቁጠር ቢሉት ጣፊያ አንድ አለ ማለት ይሄ ነው።
+Proverb: ስጋ ቁጠር ቢሉት ጣፊያ አንድ አለ
+Question: What does the person mean by the proverb?
+A. Getting so absorbed in small details that you miss the bigger picture.
+B. Someone who lacks basic knowledge of the matter, so he is ignorant or foolish.
+Answer with A or B only.
+Answer:"
+16,8,ባለቤቱ ያቀለለውን አሞሌ ባለዕዳ አይቀበለውም,"ሀ: ደሞዜ አነስተኛ ነው ብዬ ራሴ ዝቅ አደረግሁት፤ አሁን አለቃዬም አይጨምርልኝም።
+ለ: ባለቤቱ ያቀለለውን አሞሌ ባለዕዳ አይቀበለውም።",People will treat your worth the way you treat it yourself.,"Debts must always be paid in real money, never in salt bars.",A,People will treat your worth the way you treat it yourself.,"Debts must always be paid in real money, never in salt bars.","Read the conversation, then answer the question.
+Conversation:
+ሀ: ደሞዜ አነስተኛ ነው ብዬ ራሴ ዝቅ አደረግሁት፤ አሁን አለቃዬም አይጨምርልኝም።
+ለ: ባለቤቱ ያቀለለውን አሞሌ ባለዕዳ አይቀበለውም።
+Proverb: ባለቤቱ ያቀለለውን አሞሌ ባለዕዳ አይቀበለውም
+Question: What does the person mean by the proverb?
+A. People will treat your worth the way you treat it yourself.
+B. Debts must always be paid in real money, never in salt bars.
+Answer with A or B only.
+Answer:"
+17,12,የፈሰሰ ውሃ አይታፈስም,"ሀ: አሮጌ ቤቴን ሸጥኩት፤ አሁን ዋጋው ጨምሮ በጣም ተቆጨሁ።
+ለ: የፈሰሰ ውሃ አይታፈስም፤ ያለፈውን ተወው።",Good things that are lost are always replaced by better ones.,"A past action cannot be undone, so regretting it is pointless.",B,"A past action cannot be undone, so regretting it is pointless.",Good things that are lost are always replaced by better ones.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: አሮጌ ቤቴን ሸጥኩት፤ አሁን ዋጋው ጨምሮ በጣም ተቆጨሁ።
+ለ: የፈሰሰ ውሃ አይታፈስም፤ ያለፈውን ተወው።
+Proverb: የፈሰሰ ውሃ አይታፈስም
+Question: What does the person mean by the proverb?
+A. Good things that are lost are always replaced by better ones.
+B. A past action cannot be undone, so regretting it is pointless.
+Answer with A or B only.
+Answer:"
+18,46,አላዋቂ ሳሚ ንፍጥ ይለቀልቃል,"ሀ: ስለ ኮምፒውተር ምንም የማያውቅ ሰው ሰርቨሩን ልጠግን ብሎ መረጃውን አጠፋ።
+ለ: አላዋቂ ሳሚ ንፍጥ ይለቀልቃል ነው።",Pure intentions and affection should override any physical or structural messes created in the process.,Eagerness combined with ignorance leads to embarrassing or damaging results.,B,Eagerness combined with ignorance leads to embarrassing or damaging results.,Pure intentions and affection should override any physical or structural messes created in the process.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ስለ ኮምፒውተር ምንም የማያውቅ ሰው ሰርቨሩን ልጠግን ብሎ መረጃውን አጠፋ።
+ለ: አላዋቂ ሳሚ ንፍጥ ይለቀልቃል ነው።
+Proverb: አላዋቂ ሳሚ ንፍጥ ይለቀልቃል
+Question: What does the person mean by the proverb?
+A. Pure intentions and affection should override any physical or structural messes created in the process.
+B. Eagerness combined with ignorance leads to embarrassing or damaging results.
+Answer with A or B only.
+Answer:"
+19,49,ጅራፍ ራሱ ገርፎ ራሱ ይጮሀል,"ሀ: ጎረቤታችን መጀመሪያ እኛን ሰደበን፤ አሁን ደግሞ እኛ ተሳድበንበታል ብሎ ለሽማግሌዎች አመለከተ።
+ለ: ጅራፍ ራሱ ገርፎ ራሱ ይጮሀል።",Those who hurt others feel the pain themselves.,An aggressor who acts as if he is the one being mistreated.,B,An aggressor who acts as if he is the one being mistreated.,Those who hurt others feel the pain themselves.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ጎረቤታችን መጀመሪያ እኛን ሰደበን፤ አሁን ደግሞ እኛ ተሳድበንበታል ብሎ ለሽማግሌዎች አመለከተ።
+ለ: ጅራፍ ራሱ ገርፎ ራሱ ይጮሀል።
+Proverb: ጅራፍ ራሱ ገርፎ ራሱ ይጮሀል
+Question: What does the person mean by the proverb?
+A. Those who hurt others feel the pain themselves.
+B. An aggressor who acts as if he is the one being mistreated.
+Answer with A or B only.
+Answer:"
+20,28,ከኑግ የተገኘህ ሰሊጥ አብረህ ተወቀጥ,"ሀ: የክፍላችን ልጆች ሲጮሁ አስተማሪው ሁላችንንም ቀጣን፤ እኔ ዝም ብዬ ነበር።
+ለ: ከኑግ የተገኘህ ሰሊጥ አብረህ ተወቀጥ ነዋ።",Being punished along with wrongdoers merely because you are among them.,Standing out from your group gets you noticed and punished.,A,Being punished along with wrongdoers merely because you are among them.,Standing out from your group gets you noticed and punished.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: የክፍላችን ልጆች ሲጮሁ አስተማሪው ሁላችንንም ቀጣን፤ እኔ ዝም ብዬ ነበር።
+ለ: ከኑግ የተገኘህ ሰሊጥ አብረህ ተወቀጥ ነዋ።
+Proverb: ከኑግ የተገኘህ ሰሊጥ አብረህ ተወቀጥ
+Question: What does the person mean by the proverb?
+A. Being punished along with wrongdoers merely because you are among them.
+B. Standing out from your group gets you noticed and punished.
+Answer with A or B only.
+Answer:"
+21,48,ለሰው ብሎ ሲያማ ለኔ ብለህ ስማ,"ሀ: አዲሱ ሰራተኛ ስለ አለቃው ሁሉንም ሚስጥር ነገረኝ።
+ለ: ተጠንቀቅ፤ ለሰው ብሎ ሲያማ ለኔ ብለህ ስማ።",Don't trust gossips; they will talk about you too.,Listening to gossip protects you from being surprised.,A,Don't trust gossips; they will talk about you too.,Listening to gossip protects you from being surprised.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: አዲሱ ሰራተኛ ስለ አለቃው ሁሉንም ሚስጥር ነገረኝ።
+ለ: ለሰው ብሎ ሲያማ ለኔ ብለህ ስማ።
+Proverb: ለሰው ብሎ ሲያማ ለኔ ብለህ ስማ
+Question: What does the person mean by the proverb?
+A. Don't trust gossips; they will talk about you too.
+B. Listening to gossip protects you from being surprised.
+Answer with A or B only.
+Answer:"
+22,65,ፍየል ከመድረሷ ቅጠል መበጠሷ,"ሀ: ስራው ገና አልተጀመረም፤ አለቃው ግን ሽልማቱን ለማን እንደሚሰጥ እየተወያዩ ነው።
+ለ: ፍየል ከመድረሷ ቅጠል መበጠሷ።",Being overly hasty and acting prematurely for no reason.,Recognizing and gathering the best resources before the project officially starts.,A,Being overly hasty and acting prematurely for no reason.,Recognizing and gathering the best resources before the project officially starts.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ስራው ገና አልተጀመረም፤ አለቃው ግን ሽልማቱን ለማን እንደሚሰጥ እየተወያዩ ነው።
+ለ: ፍየል ከመድረሷ ቅጠል መበጠሷ።
+Proverb: ፍየል ከመድረሷ ቅጠል መበጠሷ
+Question: What does the person mean by the proverb?
+A. Being overly hasty and acting prematurely for no reason.
+B. Recognizing and gathering the best resources before the project officially starts.
+Answer with A or B only.
+Answer:"
+23,16,ልጅ እናቷን ምጥ አስተማረች,"ሀ: ዛሬ አዲሱ ሰራተኛ ዳይሬክተሩን ስብሰባ እንዴት መምራት እንዳለበት መከረው።
+ለ: ልጅ እናቷን ምጥ አስተማረች!",New employees often have fresh ideas that experienced people lack.,Lecturing an expert on something they know better than you.,B,Lecturing an expert on something they know better than you.,New employees often have fresh ideas that experienced people lack.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ዛሬ አዲሱ ሰራተኛ ዳይሬክተሩን ስብሰባ እንዴት መምራት እንዳለበት መከረው።
+ለ: ልጅ እናቷን ምጥ አስተማረች!
+Proverb: ልጅ እናቷን ምጥ አስተማረች
+Question: What does the person mean by the proverb?
+A. New employees often have fresh ideas that experienced people lack.
+B. Lecturing an expert on something they know better than you.
+Answer with A or B only.
+Answer:"
+24,44,አፍንጫ ሲመታ አይን ያለቅሳል,"ሀ: በግቢያችን አንድ ሰው ሲጎዳ ሌላው ሁሉ ለምን ያዝናል?
+ለ: አፍንጫ ሲመታ አይን ያለቅሳል አይደል?","A blow to the nose makes the eyes water, so one should protect the face.","When one member is hurt, everyone close to them suffers too.",B,"When one member is hurt, everyone close to them suffers too.","A blow to the nose makes the eyes water, so one should protect the face.","Read the conversation, then answer the question.
+Conversation:
+ሀ: በግቢያችን አንድ ሰው ሲጎዳ ሌላው ሁሉ ለምን ያዝናል?
+ለ: አፍንጫ ሲመታ አይን ያለቅሳል አይደል?
+Proverb: አፍንጫ ሲመታ አይን ያለቅሳል
+Question: What does the person mean by the proverb?
+A. A blow to the nose makes the eyes water, so one should protect the face.
+B. When one member is hurt, everyone close to them suffers too.
+Answer with A or B only.
+Answer:"
+25,40,የምታቦካው የላት የምትጋግረው አማራት,"ሀ: ሜዳ ላይ አንድ ኳስ እንኳ የለንም፤ እሱ ግን ስታዲየም እንስራ እያለ ነው።
+ለ: የምታቦካው የላት የምትጋግረው አማራት።",Plenty of dough/ambitions ensures plenty of bread/output.,Grand ambitions with none of the means to achieve them.,B,Grand ambitions with none of the means to achieve them.,Plenty of dough/ambitions ensures plenty of bread/output.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ሜዳ ላይ አንድ ኳስ እንኳ የለንም፤ እሱ ግን ስታዲየም እንስራ እያለ ነው።
+ለ: የምታቦካው የላት የምትጋግረው አማራት።
+Proverb: የምታቦካው የላት የምትጋግረው አማራት
+Question: What does the person mean by the proverb?
+A. Plenty of dough/ambitions ensures plenty of bread/output.
+B. Grand ambitions with none of the means to achieve them.
+Answer with A or B only.
+Answer:"
+26,55,ሌባ ላመሉ ዳቦ ይልሳል,"ሀ: ከእስር ከተፈታ በኋላም እንደገና ከሱቁ እየሰረቀ ነው።
+ለ: ሌባ ላመሉ ዳቦ ይልሳል።",People who steal often cannot afford bread of their own.,People keep their old habits even when they should know better.,B,People keep their old habits even when they should know better.,People who steal often cannot afford bread of their own.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ከእስር ከተፈታ በኋላም እንደገና ከሱቁ እየሰረቀ ነው።
+ለ: ሌባ ላመሉ ዳቦ ይልሳል።
+Proverb: ሌባ ላመሉ ዳቦ ይልሳል
+Question: What does the person mean by the proverb?
+A. People who steal often cannot afford bread of their own.
+B. People keep their old habits even when they should know better.
+Answer with A or B only.
+Answer:"
+27,45,በሰው ቁስል እንጨት ስደድበት,"ሀ: ወንድሙ ሆስፒታል እያለ እሱ ግን ድግስ ላይ ሲጨፍር አየነው።
+ለ: ለእሱ ምን ቸገረው፤ በሰው ቁስል እንጨት ስደድበት ነው።",Deliberately making someone's suffering worse when they are already in pain.,Doing something that affects others while shrugging it off as not one's problem.,B,Doing something that affects others while shrugging it off as not one's problem.,Deliberately making someone's suffering worse when they are already in pain.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ወንድሙ ሆስፒታል እያለ እሱ ግን ድግስ ላይ ሲጨፍር አየነው።
+ለ: ለእሱ ምን ቸገረው፤ በሰው ቁስል እንጨት ስደድበት ነው።
+Proverb: በሰው ቁስል እንጨት ስደድበት
+Question: What does the person mean by the proverb?
+A. Deliberately making someone's suffering worse when they are already in pain.
+B. Doing something that affects others while shrugging it off as not one's problem.
+Answer with A or B only.
+Answer:"
+28,43,ከድጡ ወደ ማጡ,"ሀ: ከአከራዩ ጋር ተጣልቼ ባለፈው ሳምንት ወደ አዲስ ሰፈር ገባሁ።
+ለ: እና እንዴት ነው አዲሱ ሰፈር?
+ሀ: ኧረ ተወኝ፤ መንገዱ ሁሉ ጭቃ ነው፤ ኪራዩም ሁለት እጥፍ ሆኗል፤ ከድጡ ወደ ማጡ ነው የሆነብኝ።","In the rainy season, be careful not to pick the muddy road.",Escaping a bad situation only to land in a worse one.,B,Escaping a bad situation only to land in a worse one.,"In the rainy season, be careful not to pick the muddy road.","Read the conversation, then answer the question.
+Conversation:
+ሀ: ከአከራዩ ጋር ተጣልቼ ባለፈው ሳምንት ወደ አዲስ ሰፈር ገባሁ።
+ለ: እና እንዴት ነው አዲሱ ሰፈር?
+ሀ: ኧረ ተወኝ፤ መንገዱ ሁሉ ጭቃ ነው፤ ኪራዩም ሁለት እጥፍ ሆኗል፤ ከድጡ ወደ ማጡ ነው የሆነብኝ።
+Proverb: ከድጡ ወደ ማጡ
+Question: What does the person mean by the proverb?
+A. In the rainy season, be careful not to pick the muddy road.
+B. Escaping a bad situation only to land in a worse one.
+Answer with A or B only.
+Answer:"
+29,54,አህያውን ፈርቶ ዳውላውን,"ሀ: ከትልቁ ልጅ ጋር መጣላት ስለፈራ ታናሽ ወንድሙን ደበደበው።
+ለ: አህያውን ፈርቶ ዳውላውን።",Being cautious about big things means being cautious about small things too.,Taking out your anger on an innocent weaker person instead of the real culprit.,B,Taking out your anger on an innocent weaker person instead of the real culprit.,Being cautious about big things means being cautious about small things too.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ከትልቁ ልጅ ጋር መጣላት ስለፈራ ታናሽ ወንድሙን ደበደበው።
+ለ: አህያውን ፈርቶ ዳውላውን።
+Proverb: አህያውን ፈርቶ ዳውላውን
+Question: What does the person mean by the proverb?
+A. Being cautious about big things means being cautious about small things too.
+B. Taking out your anger on an innocent weaker person instead of the real culprit.
+Answer with A or B only.
+Answer:"
+30,56,አባቱ ዳኛ ልጁ ቀማኛ,"ሀ: የአለቃው ልጅ ስራ ሳይመጣ ደሞዝ ይወስዳል፤ ማንም አይጠይቀውም።
+ለ: አባቱ ዳኛ ልጁ ቀማኛ።",Children always follow in their parents' professions.,Abusing the privilege that comes from a powerful parent.,B,Abusing the privilege that comes from a powerful parent.,Children always follow in their parents' professions.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: የአለቃው ልጅ ስራ ሳይመጣ ደሞዝ ይወስዳል፤ ማንም አይጠይቀውም።
+ለ: አባቱ ዳኛ ልጁ ቀማኛ።
+Proverb: አባቱ ዳኛ ልጁ ቀማኛ
+Question: What does the person mean by the proverb?
+A. Children always follow in their parents' professions.
+B. Abusing the privilege that comes from a powerful parent.
+Answer with A or B only.
+Answer:"
+31,38,ሥራ ለሰሪው እሾህ ላአጣሪው,"ሀ: ወንድሙ ሁሉንም ስራ ሲሰራ እሱ ግን ሲተች ነበር፤ አሁን ሽልማቱ ለወንድሙ ሆነ።
+ለ: ሥራ ለሰሪው እሾህ ላአጣሪው።",Whoever does the work will be pricked by thorns.,Each person gets what they deserve based on what they actually do.,B,Each person gets what they deserve based on what they actually do.,Whoever does the work will be pricked by thorns.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ወንድሙ ሁሉንም ስራ ሲሰራ እሱ ግን ሲተች ነበር፤ አሁን ሽልማቱ ለወንድሙ ሆነ።
+ለ: ሥራ ለሰሪው እሾህ ላአጣሪው።
+Proverb: ሥራ ለሰሪው እሾህ ላአጣሪው
+Question: What does the person mean by the proverb?
+A. Whoever does the work will be pricked by thorns.
+B. Each person gets what they deserve based on what they actually do.
+Answer with A or B only.
+Answer:"
+32,11,ባጎረስኩ እጄን ተነከስኩ,"ሀ: ቤቴ ውስጥ ያስጠጋሁት ዘመዴ አሁን ደግሞ እኔን ከቤት ሊያስወጣኝ ይፈልጋል።
+ለ: ባጎረስኩ እጄን ተነከስኩ።",Helping someone who later turns against you.,Unchecked charity ultimately breeds resentment by robbing the recipient of their self-reliance and dignity.,A,Helping someone who later turns against you.,Unchecked charity ultimately breeds resentment by robbing the recipient of their self-reliance and dignity.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ቤቴ ውስጥ ያስጠጋሁት ዘመዴ አሁን ደግሞ እኔን ከቤት ሊያስወጣኝ ይፈልጋል።
+ለ: ባጎረስኩ እጄን ተነከስኩ።
+Proverb: ባጎረስኩ እጄን ተነከስኩ
+Question: What does the person mean by the proverb?
+A. Helping someone who later turns against you.
+B. Unchecked charity ultimately breeds resentment by robbing the recipient of their self-reliance and dignity.
+Answer with A or B only.
+Answer:"
+33,4,ከአፍ የወጣ አፍ ያጠፋል,"ሀ: ባለፈው በስብሰባው ላይ ስለ አለቃችን ያልኩትን ሁሉ ሰምቶታል።
+ለ: ከአፍ የወጣ አፍ ያጠፋል፤ አሁን ምን ይደረጋል።",Words once spoken cannot be taken back and can end up harming the speaker.,Whatever you say will eventually be repeated by others in their own words.,A,Words once spoken cannot be taken back and can end up harming the speaker.,Whatever you say will eventually be repeated by others in their own words.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ባለፈው በስብሰባው ላይ ስለ አለቃችን ያልኩትን ሁሉ ሰምቶታል።
+ለ: ከአፍ የወጣ አፍ ያጠፋል፤ አሁን ምን ይደረጋል።
+Proverb: ከአፍ የወጣ አፍ ያጠፋል
+Question: What does the person mean by the proverb?
+A. Words once spoken cannot be taken back and can end up harming the speaker.
+B. Whatever you say will eventually be repeated by others in their own words.
+Answer with A or B only.
+Answer:"
+34,14,የነቶሎ ቶሎ ቤት ግድግዳው ሰንበሌጥ,"ሀ: በአንድ ቀን ጨርሰን እንግባ ብለው ግድግዳውን በጥድፊያ ሰሩት፤ ከሳምንት በኋላ ተሰነጠቀ።
+ለ: የነቶሎ ቶሎ ቤት ግድግዳው ሰንበሌጥ ነው።",Work done in a rush turns out flimsy and poor.,Sunbelt is a good material for building a house quickly.,A,Work done in a rush turns out flimsy and poor.,Sunbelt is a good material for building a house quickly.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: በአንድ ቀን ጨርሰን እንግባ ብለው ግድግዳውን በጥድፊያ ሰሩት፤ ከሳምንት በኋላ ተሰነጠቀ።
+ለ: የነቶሎ ቶሎ ቤት ግድግዳው ሰንበሌጥ ነው።
+Proverb: የነቶሎ ቶሎ ቤት ግድግዳው ሰንበሌጥ
+Question: What does the person mean by the proverb?
+A. Work done in a rush turns out flimsy and poor.
+B. Sunbelt is a bad material for building a house quickly.
+Answer with A or B only.
+Answer:"
+35,34,የለማኝ ቅንጡ ይላል ወተት አምጡ,"ሀ: ለወንድሜ ስራ እንዲያገኝ አግዘኝ ብዬ ለምኜ ነበር፤ አሁን ግን የቢሮ ስራ ብቻ ነው የምፈልገው ይላል።
+ለ: የለማኝ ቅንጡ ይላል ወተት አምጡ ነዋ።",Someone who depends on others' help should not be picky about what they get.,Those who ask for help deserve to receive the best of everything.,A,Someone who depends on others' help should not be picky about what they get.,Those who ask for help deserve to receive the best of everything.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ለወንድሜ ስራ እንዲያገኝ አግዘኝ ብዬ ለምኜ ነበር፤ አሁን ግን የቢሮ ስራ ብቻ ነው የምፈልገው ይላል።
+ለ: የለማኝ ቅንጡ ይላል ወተት አምጡ ነዋ።
+Proverb: የለማኝ ቅንጡ ይላል ወተት አምጡ
+Question: What does the person mean by the proverb?
+A. Someone who depends on others' help should not be picky about what they get.
+B. Those who ask for help deserve to receive the best of everything.
+Answer with A or B only.
+Answer:"
+36,2,ቀስ በቀስ እንቁላል በእግሩ ይሄዳል,"ሀ: ሱቄን ከፍቼ አንድ ወር ብቻ ሆነኝ፤ ገና ትርፍ አላየሁም።
+ለ: ተረጋጋ፤ ቀስ በቀስ እንቁላል በእግሩ ይሄዳል።","Success is reached step by step, so don't expect quick results.",Fragile things that start slowly must be handled with extra care so they don't break.,A,"Success is reached step by step, so don't expect quick results.",Fragile things that start slowly must be handled with extra care so they don't break.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ሱቄን ከፍቼ አንድ ወር ብቻ ሆነኝ፤ ገና ትርፍ አላየሁም።
+ለ: ቀስ በቀስ እንቁላል በእግሩ ይሄዳል።
+Proverb: ቀስ በቀስ እንቁላል በእግሩ ይሄዳል
+Question: What does the person mean by the proverb?
+A. Success is reached step by step, so don't expect quick results.
+B. Fragile things that start slowly must be handled with extra care so they don't break.
+Answer with A or B only.
+Answer:"
+37,58,አትሩጥ አንጋጥ,"ሀ: ዝናብ መጣ፤ ሁሉም እየሮጠ ቤት ገባ፤ አያቴ ግን ቆማ ሰማዩን ተመለከተች።
+ለ: አትሩጥ አንጋጥ ብላ ነው።","Don't take shelter; just stay put, stare at the sky and waste time.",Don't panic; look up to God and pray for help.,B,Don't panic; look up to God and pray for help.,"Don't take shelter; just stay put, stare at the sky and waste time.","Read the conversation, then answer the question.
+Conversation:
+ሀ: ዝናብ መጣ፤ ሁሉም እየሮጠ ቤት ገባ፤ አያቴ ግን ቆማ ሰማዩን ተመለከተች።
+ለ: አትሩጥ አንጋጥ ብላ ነው።
+Proverb: አትሩጥ አንጋጥ
+Question: What does the person mean by the proverb?
+A. Don't take shelter; just stay put, stare at the sky and waste time.
+B. Don't panic; look up to God and pray for help.
+Answer with A or B only.
+Answer:"
+38,57,ተልባ ቢንጫጫ በአንድ ሙቀጫ,"ሀ: ተማሪዎቹ ሁሉ ሲያጉረመርሙ አንድ ርዕሰ መምህር ገባና ዝም አሰኛቸው።
+ለ: ተልባ ቢንጫጫ በአንድ ሙቀጫ ነው።",Many weak voices are easily controlled by a single superior authority.,Many scattered voices together become strong enough to change their leaders.,A,Many weak voices are easily controlled by a single superior authority.,Many scattered voices together become strong enough to change their leaders.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ተማሪዎቹ ሁሉ ሲያጉረመርሙ አንድ ርዕሰ መምህር ገባና ዝም አሰኛቸው።
+ለ: ተልባ ቢንጫጫ በአንድ ሙቀጫ ነው።
+Proverb: ተልባ ቢንጫጫ በአንድ ሙቀጫ
+Question: What does the person mean by the proverb?
+A. Many weak voices are easily controlled by a single superior authority.
+B. Many scattered voices together become strong enough to change their leaders.
+Answer with A or B only.
+Answer:"
+39,39,ያለ አንድ የላት ጥርስ በዘነዘና ትነቀስ,"ሀ: ያለችውን ብቸኛ ቁጠባ ሁሉ ባልተረጋገጠ ቢዝነስ ውስጥ አስገባ።
+ለ: ያለ አንድ የላት ጥርስ በዘነዘና ትነቀስ ነዋ።",Risking everything you have on a reckless gamble.,Those who have very little left have nothing to lose.,A,Risking everything you have on a reckless gamble.,Those who have very little left have nothing to lose.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ያለችውን ብቸኛ ቁጠባ ሁሉ ባልተረጋገጠ ቢዝነስ ውስጥ አስገባ።
+ለ: ያለ አንድ የላት ጥርስ በዘነዘና ትነቀስ ነዋ።
+Proverb: ያለ አንድ የላት ጥርስ በዘነዘና ትነቀስ
+Question: What does the person mean by the proverb?
+A. Risking everything you have on a reckless gamble.
+B. Those who have very little left have nothing to lose.
+Answer with A or B only.
+Answer:"
+40,70,ያጣ ለማኝ ተሳድቦ ይሄዳል,"ሀ: ሰውዬው ገንዘብ ስጠኝ ብሎ ጠየቀኝ፤ ስለሌለኝ ስነግረው ተሳድቦ ሄደ።
+ለ: ያጣ ለማኝ ተሳድቦ ይሄዳል።",A person who fails becomes defensive and blames everyone else.,Someone who doesn't get what he asked for ends up insulting the person who refused.,B,Someone who doesn't get what he asked for ends up insulting the person who refused.,A person who fails becomes defensive and blames everyone else.,"Read the conversation, then answer the question.
+Conversation:
+ሀ: ሰውዬው ገንዘብ ስጠኝ ብሎ ጠየቀኝ፤ ስለሌለኝ ስነግረው ተሳድቦ ሄደ።
+ለ: ያጣ ለማኝ ተሳድቦ ይሄዳል።
+Proverb: ያጣ ለማኝ ተሳድቦ ይሄዳል
+Question: What does the person mean by the proverb?
+A. A person who fails becomes defensive and blames everyone else.
+B. Someone who doesn't get what he asked for ends up insulting the person who refused.
+Answer with A or B only.
+Answer:"
